@@ -14,9 +14,38 @@ propose it there as well.
 
 ```
 cves/            one YAML file per CVE, named after the CVE id
+host-audits/     audits that run directly on the Linux host being assessed
 manifest.json    generated index: content version plus a sha256 per template
 scripts/         manifest generator
 ```
+
+## Run the NFS2ROOT host audit
+
+Run this audit on the Linux host that serves NFS, in its host network namespace.
+It reads the running kernel build, the distribution package record and the active
+NFS server configuration. A match includes the kernel package, enabled NFS
+versions and listening TCP ports. Use firewall policy to determine who can reach
+those ports.
+
+Review the template and sign a working copy with your Nuclei key. Nuclei can
+create a key on first use. Run the signed copy on the assessed host with the
+signer's public certificate available to Nuclei.
+
+```sh
+audit_dir=$(mktemp -d)
+cp host-audits/CVE-2026-99362.yaml "$audit_dir/"
+nuclei -duc -sign -t "$audit_dir/CVE-2026-99362.yaml"
+nuclei -duc -ni -code -esc -itags local -t "$audit_dir/CVE-2026-99362.yaml"
+```
+
+Coverage includes Debian 12 stock 6.1 and 6.12 kernels, Debian 13 stock 6.12
+kernels, and Ubuntu generic GA kernels on 22.04, 24.04, 26.04 and 26.10.
+The Debian 6.12 rules use the distribution fix. Rules for Debian 6.1 and
+Ubuntu stop at the latest confirmed affected package in the 2026-11-25
+advisories. A silent result can mean the service is inactive, the build is
+patched or the audit lacks evidence. Custom kernels, live patches, externally
+built modules and a missing or mismatched running package need manual review.
+Remote scanner bundles include only templates under `cves/`.
 
 ## How our scanners consume this
 

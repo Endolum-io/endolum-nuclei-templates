@@ -38,3 +38,6 @@ jobs:
         run: |
           python3 -m pip install --quiet pyyaml
           python3 scripts/build_manifest.py --check
+
+      - name: Test the NFS host audit
+        run: python3 tests/test_nfs2root.py
