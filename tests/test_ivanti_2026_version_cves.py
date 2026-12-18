@@ -12,7 +12,7 @@ from threading import Thread
 from urllib.parse import urlsplit
 
 
-TEMPLATE_DIR = Path(__file__).resolve().parents[1] / "cves" / "auto"
+TEMPLATE_DIR = Path(__file__).resolve().parents[1] / "cves"
 TEMPLATES = {
     "CVE-2026-10520": TEMPLATE_DIR / "CVE-2026-10520.yaml",
     "CVE-2026-6973": TEMPLATE_DIR / "CVE-2026-6973.yaml",

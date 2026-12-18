@@ -14,6 +14,7 @@ bot writes back into the repo.
 import argparse
 import hashlib
 import json
+import re
 import sys
 from pathlib import Path
 
@@ -27,6 +28,7 @@ MANIFEST = ROOT / "manifest.json"
 # outside that set loads and matches but its findings are dropped before they
 # ever reach a report, so it is treated as an error here rather than shipped.
 ALLOWED_SEVERITIES = {"critical", "high", "medium", "low"}
+TEMPLATE_ID = re.compile(r"^[A-Za-z0-9][A-Za-z0-9._-]{0,255}$")
 
 
 def file_sha256(path: Path) -> str:
@@ -52,6 +54,10 @@ def collect() -> tuple[list[dict], list[str]]:
 
         if not template_id:
             errors.append(f"{rel}: missing id")
+        elif not TEMPLATE_ID.fullmatch(template_id):
+            errors.append(f"{rel}: id {template_id!r} is not a safe template identifier")
+        elif path.stem != template_id:
+            errors.append(f"{rel}: filename must match id {template_id}")
         elif template_id in seen_ids:
             errors.append(f"{rel}: id {template_id} already used by {seen_ids[template_id]}")
         else:

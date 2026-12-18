@@ -14,8 +14,8 @@ from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 TEMPLATES = {
-    "CVE-2021-39226": ROOT / "cves" / "auto" / "CVE-2021-39226.yaml",
-    "CVE-2021-43798": ROOT / "cves" / "auto" / "CVE-2021-43798.yaml",
+    "CVE-2021-39226": ROOT / "cves" / "CVE-2021-39226.yaml",
+    "CVE-2021-43798": ROOT / "cves" / "CVE-2021-43798.yaml",
 }
 USER_AGENT = (
     "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 "

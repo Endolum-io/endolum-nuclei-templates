@@ -15,7 +15,6 @@ from urllib.parse import urlsplit
 TEMPLATE = (
     Path(__file__).resolve().parents[1]
     / "cves"
-    / "auto"
     / "CVE-2026-140097.yaml"
 )
 VITE_CLIENT = "\n".join(

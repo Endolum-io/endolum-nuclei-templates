@@ -12,7 +12,7 @@ from threading import Thread
 from urllib.parse import urlsplit
 
 
-TEMPLATE = Path(__file__).resolve().parents[1] / "cves" / "auto" / "CVE-2026-61500.yaml"
+TEMPLATE = Path(__file__).resolve().parents[1] / "cves" / "CVE-2026-61500.yaml"
 USER_AGENT = (
     "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 "
     "(KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
