@@ -1,6 +1,6 @@
 {
-  "version": "971c68f5a29e",
-  "count": 258,
+  "version": "8e8697f5b607",
+  "count": 259,
   "templates": [
     {
       "path": "cves/CVE-2014-6287.yaml",
@@ -1063,6 +1063,12 @@
       "id": "CVE-2026-129955",
       "severity": "critical",
       "sha256": "5aa7dff9bfa9d4f44b0e35aa7e83cba9a5e3f777ca5cea7fc14b67f2edf5bd6e"
+    },
+    {
+      "path": "cves/CVE-2026-130156.yaml",
+      "id": "CVE-2026-130156",
+      "severity": "critical",
+      "sha256": "c88f6abf308262d33fbefbc95fb2b742e1bc45bd1cc5dff3eae8291e40727ee2"
     },
     {
       "path": "cves/CVE-2026-130369.yaml",
