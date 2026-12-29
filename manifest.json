@@ -1,6 +1,6 @@
 {
-  "version": "56c15b16b79b",
-  "count": 291,
+  "version": "73fd8fa2f483",
+  "count": 294,
   "templates": [
     {
       "path": "cves/CVE-2014-6287.yaml",
@@ -67,6 +67,12 @@
       "id": "CVE-2019-3398",
       "severity": "high",
       "sha256": "fa32a7402d897e152c2f0da9777bffbbe051c0a031789b6e05b73f1d2b9cea98"
+    },
+    {
+      "path": "cves/CVE-2020-15175.yaml",
+      "id": "CVE-2020-15175",
+      "severity": "critical",
+      "sha256": "e7aa97a1a0b2e7688343bc6d0188f3a090aaccfdfac2f4aeac90ec4a422ba39c"
     },
     {
       "path": "cves/CVE-2021-26084.yaml",
@@ -1437,6 +1443,12 @@
       "sha256": "cc4961d30ce4c0f5e4bb42913859edf843264469849f58f8b9343949748f95fb"
     },
     {
+      "path": "cves/CVE-2026-161211.yaml",
+      "id": "CVE-2026-161211",
+      "severity": "critical",
+      "sha256": "aea73144ad70567cc6cc1d7fc8d34b7dc4e7f18ed7f023079767f356828217f5"
+    },
+    {
       "path": "cves/CVE-2026-161355.yaml",
       "id": "CVE-2026-161355",
       "severity": "high",
@@ -1549,6 +1561,12 @@
       "id": "CVE-2026-50522",
       "severity": "critical",
       "sha256": "87a3d14f36b370e7c66b941490405cb18fc075303eb4911ea38b73e4308be6ec"
+    },
+    {
+      "path": "cves/CVE-2026-52728.yaml",
+      "id": "CVE-2026-52728",
+      "severity": "high",
+      "sha256": "bb24e41dc54b29b55e09604bc9cd1d8a19fe7fe00eaf261a0d3734cc5ab1bb5d"
     },
     {
       "path": "cves/CVE-2026-53998.yaml",
