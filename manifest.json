@@ -1,6 +1,6 @@
 {
-  "version": "73fd8fa2f483",
-  "count": 294,
+  "version": "bf1e9b8cc535",
+  "count": 300,
   "templates": [
     {
       "path": "cves/CVE-2014-6287.yaml",
@@ -1305,6 +1305,12 @@
       "sha256": "46057be5ae594cbbc3c832a88c8de304ef225b83715053ac8fe7086cd1ae1747"
     },
     {
+      "path": "cves/CVE-2026-149566.yaml",
+      "id": "CVE-2026-149566",
+      "severity": "high",
+      "sha256": "0f2fe86a5e62021a88b6df6655ba6ccd632e3bc2bce05e694e1250139c79a8dd"
+    },
+    {
       "path": "cves/CVE-2026-149704.yaml",
       "id": "CVE-2026-149704",
       "severity": "high",
@@ -1437,6 +1443,24 @@
       "sha256": "a7cc7334648f6726fad5ff48721372163afc069a757fdde72f764717b59ae7df"
     },
     {
+      "path": "cves/CVE-2026-160616.yaml",
+      "id": "CVE-2026-160616",
+      "severity": "medium",
+      "sha256": "e26072131a4ab71d341422cec274d954d33aae9f05b9661585202c6f5c423d86"
+    },
+    {
+      "path": "cves/CVE-2026-160618.yaml",
+      "id": "CVE-2026-160618",
+      "severity": "medium",
+      "sha256": "6ed5d5ec044dbb452a9797999067adac66732459d4dbbe586dc2f0a86037ecee"
+    },
+    {
+      "path": "cves/CVE-2026-160619.yaml",
+      "id": "CVE-2026-160619",
+      "severity": "critical",
+      "sha256": "79ff7e10e9a08988d4f74027b76afbe7d4f5dd67daea50dc7f99d5dbc6ab6796"
+    },
+    {
       "path": "cves/CVE-2026-160954.yaml",
       "id": "CVE-2026-160954",
       "severity": "critical",
@@ -1453,6 +1477,12 @@
       "id": "CVE-2026-161355",
       "severity": "high",
       "sha256": "cebe8d42a0380d80fc9e540d18b82f8fda6895d8c18b39f9767eaf954dc192de"
+    },
+    {
+      "path": "cves/CVE-2026-162589.yaml",
+      "id": "CVE-2026-162589",
+      "severity": "high",
+      "sha256": "577a89f862a8cd3ff5e6aa4f929a73a5aa8620b91d52e32fe29ec2f5a37cf035"
     },
     {
       "path": "cves/CVE-2026-18577.yaml",
@@ -1723,6 +1753,12 @@
       "id": "CVE-2026-9198",
       "severity": "critical",
       "sha256": "cebf0fe51c6cc6b24ebc97b81c947c3550d0354e4ef51f82b8b53c8e673585fb"
+    },
+    {
+      "path": "cves/CVE-2026-94182.yaml",
+      "id": "CVE-2026-94182",
+      "severity": "critical",
+      "sha256": "5027d460f3ad5474884eea6d054f9169490c2475cd0ae3c00a91a4fb3ccfa31d"
     },
     {
       "path": "cves/CVE-2026-96652.yaml",
